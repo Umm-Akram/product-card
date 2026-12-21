@@ -1,0 +1,26 @@
+
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Амина",
+      "surname": "Иванова",
+      "email": "amina@gmail.com",
+      "age": 25
+    },
+    {
+      "id": 2,
+      "name": "Дана",
+      "surname": "Петрова",
+      "email": "dana@gmail.com",
+      "age": 30
+    },
+    {
+      "id": 3,
+      "name": "Аружан",
+      "surname": "Сидорова",
+      "email": "aruzhan@gmail.com",
+      "age": 22
+    }
+  ]
+}
